@@ -71,8 +71,8 @@
         2
       ],
       "forras": "szezon",
-      "allapot": "draft",
-      "allapotDatum": "2026-11-23",
+      "allapot": "live",
+      "allapotDatum": "2026-11-27",
       "adat": null,
       "kizarva": null
     },
@@ -90,8 +90,8 @@
         3
       ],
       "forras": "szezon",
-      "allapot": "topic",
-      "allapotDatum": null,
+      "allapot": "draft",
+      "allapotDatum": "2026-11-30",
       "adat": null,
       "kizarva": null
     },
@@ -148,8 +148,8 @@
         12
       ],
       "forras": "ugyfel",
-      "allapot": "topic",
-      "allapotDatum": null,
+      "allapot": "draft",
+      "allapotDatum": "2026-12-07",
       "adat": null,
       "kizarva": null
     },
