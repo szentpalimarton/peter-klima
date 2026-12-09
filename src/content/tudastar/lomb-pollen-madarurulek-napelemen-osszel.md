@@ -49,7 +49,7 @@ Egy földre telepített, könnyen elérhető panelről a laza leveleket Ön is l
 - ne használjon bolti mosószert, mert csíkot és filmréteget hagyhat;
 - tetőre, létrára ne másszon fel: ott a legnagyobb kockázat maga a leesés.
 
-Hogy mikor fér bele a házi tisztítás, és mikor veszélyes, azt a [Napelem tisztítás házilag](/tudastar/napelem-tisztitas-hazilag/) cikkünk részletezi.
+Hogy mikor fér bele a házi tisztítás, és mikor veszélyes, azt a [Napelem tisztítás házilag](/tudastar/napelem-tisztitas-hazilag/) cikkünk részletezi. A tisztítószerek és a víznyomás kockázatairól a [Sérülhet a napelem tisztítás közben?](/tudastar/serul-a-napelem-tisztitas-kozben/) cikkünk ír.
 
 Melyik szennyeződéssel mi a teendő ősszel:
 
