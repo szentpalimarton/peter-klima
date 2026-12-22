@@ -90,8 +90,8 @@
         3
       ],
       "forras": "szezon",
-      "allapot": "draft",
-      "allapotDatum": "2026-11-30",
+      "allapot": "live",
+      "allapotDatum": "2026-12-09",
       "adat": null,
       "kizarva": null
     },
@@ -148,8 +148,8 @@
         12
       ],
       "forras": "ugyfel",
-      "allapot": "topic",
-      "allapotDatum": null,
+      "allapot": "draft",
+      "allapotDatum": "2026-12-07",
       "adat": null,
       "kizarva": null
     },
@@ -209,7 +209,10 @@
       "allapot": "topic",
       "allapotDatum": null,
       "adat": null,
-      "kizarva": null
+      "kizarva": {
+        "datum": "2026-12-14",
+        "ok": "Márton döntése (2026-12-14): a cikk nem tetszik, és a téma sem igazán kell. A „Kapok számlát? Cégeknek is dolgoznak?” kérdésre a GYIK és a szolgáltatásoldalak rövid válasza elég. A téma kizárva a téma-sorból."
+      }
     },
     {
       "id": "hogyan-zajlik-az-idopont-es-a-munka",
@@ -231,8 +234,8 @@
         12
       ],
       "forras": "ugyfel",
-      "allapot": "topic",
-      "allapotDatum": null,
+      "allapot": "draft",
+      "allapotDatum": "2026-12-21",
       "adat": null,
       "kizarva": null
     },
