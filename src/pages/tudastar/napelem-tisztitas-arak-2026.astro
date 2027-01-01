@@ -2,9 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import { BRAND, PHONE_DISPLAY, PHONE_TEL, withBase } from '../../consts';
 
-const title = 'Napelem tisztítás árak 2026-ban – mitől függ, mennyibe kerül? | Péter';
+const title = 'Napelem tisztítás árak 2027-ben – mitől függ, mennyibe kerül? | Péter';
 const description =
-  'Mennyibe kerül a napelem tisztítás 2026-ban? Nálunk 1–10 panel 35 000 Ft-tól. Mitől függ az ár: panelszám, hozzáférés, szennyezettség – átlátható árlistával.';
+  'Mennyibe kerül a napelem tisztítás 2027-ben? Nálunk 1–10 panel 35 000 Ft-tól. Mitől függ az ár: panelszám, hozzáférés, szennyezettség – átlátható árlistával.';
 
 const homeUrl = withBase('/');
 const tudastarUrl = withBase('/tudastar/');
@@ -14,7 +14,7 @@ const pageUrl = new URL(withBase('/tudastar/napelem-tisztitas-arak-2026/'), Astr
 
 const faq = [
   {
-    q: 'Mennyibe kerül a napelem tisztítás 2026-ban?',
+    q: 'Mennyibe kerül a napelem tisztítás 2027-ben?',
     a: 'Nálunk 1–10 panel 35 000 Ft, 11–15 panel 50 000 Ft, 16–20 panel 65 000 Ft, 21–25 panel 80 000 Ft; 25 panel felett minden további 5 panel +15 000 Ft. Az ár normál körülmények között érvényes.',
   },
   {
@@ -31,10 +31,10 @@ const schema = [
   {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Napelem tisztítás árak 2026-ban – mitől függ, mennyibe kerül?',
+    headline: 'Napelem tisztítás árak 2027-ben – mitől függ, mennyibe kerül?',
     description,
     datePublished: '2026-07-25',
-    dateModified: '2026-07-25',
+    dateModified: '2027-01-01',
     inLanguage: 'hu',
     author: { '@type': 'Organization', name: BRAND },
     publisher: { '@type': 'Organization', name: BRAND },
@@ -51,7 +51,7 @@ const schema = [
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Főoldal', item: Astro.site?.toString() },
       { '@type': 'ListItem', position: 2, name: 'Tudástár', item: new URL(withBase('/tudastar/'), Astro.site).toString() },
-      { '@type': 'ListItem', position: 3, name: 'Napelem tisztítás árak 2026', item: pageUrl },
+      { '@type': 'ListItem', position: 3, name: 'Napelem tisztítás árak 2027', item: pageUrl },
     ],
   },
 ];
@@ -60,9 +60,9 @@ const schema = [
 <Base {title} {description} {schema} ogType="article">
   <section class="page-hero">
     <div class="wrap">
-      <nav class="breadcrumb"><a href={homeUrl}>Főoldal</a> › <a href={tudastarUrl}>Tudástár</a> › Napelem tisztítás árak 2026</nav>
+      <nav class="breadcrumb"><a href={homeUrl}>Főoldal</a> › <a href={tudastarUrl}>Tudástár</a> › Napelem tisztítás árak 2027</nav>
       <span class="kicker">Tudástár</span>
-      <h1>Napelem tisztítás árak 2026-ban – mitől függ, mennyibe kerül?</h1>
+      <h1>Napelem tisztítás árak 2027-ben – mitől függ, mennyibe kerül?</h1>
     </div>
   </section>
 
